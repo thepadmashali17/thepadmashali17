@@ -1,11 +1,11 @@
 # Hi, I’m Vikas
 
 > *“So… you finally found my profile.”*  
-> I’m an **AI/ML Engineer**" training models, breaking assumptions,  
+> I’m an **AI/ML Engineer**, training models, breaking assumptions,  
 > and turning data into decisions.  
-> Every repository here is part of my learning arc ⚔️🤖
----
+> Every repository here is part of my learning arc.
 
+---
 
 ## CORE SKILLS
 
@@ -47,6 +47,31 @@
 
 ---
 
+## COMPETITIVE PROGRAMMING
+
+I actively practice **data structures, algorithms, and problem-solving**
+through competitive programming platforms.
+
+<p align="left">
+  <a href="https://codeforces.com/profile/vikaspadmashali17" target="_blank">
+    <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/codeforces.svg" width="40"/>
+  </a>
+  <a href="https://www.codechef.com/users/jo_hyeok" target="_blank">
+    <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/codechef.svg" width="40"/>
+  </a>
+  <a href="https://leetcode.com/u/WZqJHrKwt9/" target="_blank">
+    <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/leetcode.svg" width="40"/>
+  </a>
+</p>
+
+**Focus Areas**
+- Data Structures & Algorithms
+- Time and Space Optimization
+- Competitive problem-solving mindset
+- Translating algorithmic thinking into ML efficiency
+
+---
+
 ## WHAT YOU’LL FIND HERE
 - Machine learning and deep learning projects
 - Model experimentation and performance tuning
@@ -66,7 +91,7 @@
 
 ## CONNECT
 <p align="left">
-  <a href="https://linkedin.com" target="www.linkedin.com/in/vikas-padmashali">
+  <a href="YOUR_LINKEDIN_PROFILE_LINK" target="_blank">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linkedin/linkedin-original.svg" width="40"/>
   </a>
 </p>
