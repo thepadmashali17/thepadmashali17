@@ -69,9 +69,6 @@
   <a href="https://linkedin.com" target="www.linkedin.com/in/vikas-padmashali">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linkedin/linkedin-original.svg" width="40"/>
   </a>
-  <a href="vikasharshith@gmail.com">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/google/google-original.svg" width="40"/>
-  </a>
 </p>
 
 ---
