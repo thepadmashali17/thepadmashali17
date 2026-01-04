@@ -1,16 +1,81 @@
-## Hi there 👋
+# Hi, I’m Vikas
 
-<!--
-**thepadmashali17/thepadmashali17** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> *“So… you finally found my profile.”*  
+> I’m an **AI/ML Engineer**" training models, breaking assumptions,  
+> and turning data into decisions.  
+> Every repository here is part of my learning arc ⚔️🤖
+---
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## CORE SKILLS
+
+### Programming Languages
+<p align="left">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="45"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="45"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="45"/>
+</p>
+
+---
+
+### Machine Learning & Deep Learning
+<p align="left">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg" width="45"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" width="45"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/keras/keras-original.svg" width="45"/>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" width="45"/>
+</p>
+
+---
+
+### Data & Analysis
+<p align="left">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" width="45"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" width="45"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/matplotlib/matplotlib-original.svg" width="45"/>
+</p>
+
+---
+
+### Tools & Platforms
+<p align="left">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="45"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="45"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="45"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="45"/>
+</p>
+
+---
+
+## WHAT YOU’LL FIND HERE
+- Machine learning and deep learning projects
+- Model experimentation and performance tuning
+- Clean notebooks with clear logic
+- Practice implementations and applied projects
+- Continuous learning and improvement
+
+---
+
+## CURRENT FOCUS
+- Strengthening ML fundamentals
+- Deep learning architectures (CNN, RNN, LSTM, Transformers)
+- Model evaluation and optimization
+- Building end-to-end AI solutions
+
+---
+
+## CONNECT
+<p align="left">
+  <a href="https://linkedin.com" target="www.linkedin.com/in/vikas-padmashali">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linkedin/linkedin-original.svg" width="40"/>
+  </a>
+  <a href="vikasharshith@gmail.com">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/google/google-original.svg" width="40"/>
+  </a>
+</p>
+
+---
+
+Consistency > Motivation  
+Learning > Talking  
+Building > Watching
