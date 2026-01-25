@@ -91,7 +91,7 @@ through competitive programming platforms.
 
 ## CONNECT
 <p align="left">
-  <a href="www.linkedin.com/in/vikas-padmashali" target="_blank">
+  <a href="https://www.linkedin.com/in/vikas-padmashali" target="_blank">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linkedin/linkedin-original.svg" width="40"/>
   </a>
 </p>
