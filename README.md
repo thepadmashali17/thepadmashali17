@@ -47,23 +47,6 @@
 
 ---
 
-## COMPETITIVE PROGRAMMING
-
-I actively practice **data structures, algorithms, and problem-solving**
-through competitive programming platforms.
-
-<p align="left">
-  <a href="https://codeforces.com/profile/vikaspadmashali17" target="_blank">
-    <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/codeforces.svg" width="40"/>
-  </a>
-  <a href="https://www.codechef.com/users/jo_hyeok" target="_blank">
-    <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/codechef.svg" width="40"/>
-  </a>
-  <a href="https://leetcode.com/u/WZqJHrKwt9/" target="_blank">
-    <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/leetcode.svg" width="40"/>
-  </a>
-</p>
-
 **Focus Areas**
 - Data Structures & Algorithms
 - Time and Space Optimization
